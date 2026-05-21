@@ -2,7 +2,7 @@
 
 **Model:** CLIPSeg rd64-refined | **Seed:** 42 | **Hardware:** Kaggle T4 16 GB
 
-> **Weights:** Hosted on Kaggle — [aditya26189/clipseg-based-semantic-segmentation](https://www.kaggle.com/datasets/aditya26189/clipseg-based-semantic-segmentation) (603.2 MB, public)
+> **Weights:** Hosted on Kaggle — [anantsingh430/clipseg-based-semantic-segmentation](https://www.kaggle.com/datasets/anantsingh430/clipseg-based-semantic-segmentation) (603.2 MB, public)
 
 ---
 
@@ -41,7 +41,7 @@ report_visuals/
 ```
 
 > **Note:** Model weights (`best_clipseg_v5_seed42.pt`, 603.2 MB) are not stored in this repo.
-> Download from Kaggle: [aditya26189/clipseg-based-semantic-segmentation](https://www.kaggle.com/datasets/aditya26189/clipseg-based-semantic-segmentation)
+> Download from Kaggle: [anantsingh430/clipseg-based-semantic-segmentation](https://www.kaggle.com/datasets/anantsingh430/clipseg-based-semantic-segmentation)
 
 ---
 
@@ -127,7 +127,7 @@ Prompt variance (e.g., "segment crack" vs "detect crack") introduces small but n
 
 | Metric | Value |
 |---|---|
-| Weights | [Kaggle Dataset](https://www.kaggle.com/datasets/aditya26189/clipseg-based-semantic-segmentation) (603.2 MB, public) |
+| Weights | [Kaggle Dataset](https://www.kaggle.com/datasets/anantsingh430/clipseg-based-semantic-segmentation) (603.2 MB, public) |
 | Hardware | Kaggle T4 GPU (16 GB VRAM) |
 | Total training time | 148.8 minutes |
 | Best epoch | 84 |
